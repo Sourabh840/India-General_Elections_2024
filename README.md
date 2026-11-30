@@ -128,5 +128,5 @@ india-general-election-results-2024/
 
 ## 👨‍💻 Author
 
-**Sourabh Bansal**
+**SOURABH BANSAL**
 
